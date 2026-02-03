@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EncodingOp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "EncodingOp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
