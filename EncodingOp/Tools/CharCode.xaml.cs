@@ -159,7 +159,9 @@ namespace EncodingOp.Tools
                             break;
                         }
                 }
-                output = temp.Remove(temp.Length - 1);
+
+                if (temp.Length > 1)
+                    output = temp.Remove(temp.Length - 1);
             }
             else
             {

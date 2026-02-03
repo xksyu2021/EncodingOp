@@ -18,11 +18,12 @@ namespace EncodingOp.Tools
             {
                 Border ColorBackground = new Border()
                 {
-                    Background = new SolidColorBrush(color[i])
+                    Background = new SolidColorBrush(color[i]),
+                    Width = 220
                 };
                 TextBlock ColorName = new TextBlock()
                 {
-                    Text = color[i].ToString() + " " + colorName[i],
+                    Text = color[i].ToString() + "\n" + colorName[i],
                     Padding = new Thickness(10),
                     TextWrapping = TextWrapping.Wrap,
                     FontSize = 20,
@@ -36,7 +37,30 @@ namespace EncodingOp.Tools
                 );
 
                 ColorBackground.Child = ColorName;
-                ColorList.Children.Add(ColorBackground);
+                switch((i+1)%7)
+                {
+                    case 1:
+                        Column0.Children.Add(ColorBackground);
+                        break;
+                    case 2:
+                        Column1.Children.Add(ColorBackground);
+                        break;
+                    case 3:
+                        Column2.Children.Add(ColorBackground);
+                        break;
+                    case 4:
+                        Column3.Children.Add(ColorBackground);
+                        break;
+                    case 5:
+                        Column4.Children.Add(ColorBackground);
+                        break;
+                    case 6:
+                        Column5.Children.Add(ColorBackground);
+                        break;
+                    case 0:
+                        Column6.Children.Add(ColorBackground);
+                        break;
+                }
             }
         }
     }

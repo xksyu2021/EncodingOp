@@ -54,7 +54,7 @@
             Style="{StaticResource FeatureBorder}"
             PointerEntered="Border_PointerEntered" PointerExited="Border_PointerExited">
             <StackPanel    Style="{StaticResource FeatureStackPanel}">
-                <FontIcon Glyph="&#xE8EB;"   FontSize="40"/>
+                <FontIcon Glyph="&#xE8C1;"   FontSize="40"/>
                 <TextBlock
                     Text="字符编码"    FontSize="14"/>
             </StackPanel>
@@ -65,7 +65,7 @@
             Style="{StaticResource FeatureBorder}"
             PointerEntered="Border_PointerEntered" PointerExited="Border_PointerExited">
             <StackPanel    Style="{StaticResource FeatureStackPanel}">
-                <FontIcon Glyph="&#xE8EB;"   FontSize="40"/>
+                <FontIcon Glyph="&#xE8AB;"   FontSize="40"/>
                 <TextBlock
                     Text="进制转换"    FontSize="14"/>
             </StackPanel>
@@ -76,7 +76,7 @@
             Style="{StaticResource FeatureBorder}"
             PointerEntered="Border_PointerEntered" PointerExited="Border_PointerExited">
             <StackPanel    Style="{StaticResource FeatureStackPanel}">
-                <FontIcon Glyph="&#xE8EB;"   FontSize="40"/>
+                <FontIcon Glyph="&#xE773;"   FontSize="40"/>
                 <TextBlock
                     Text="质数查询"    FontSize="14"/>
             </StackPanel>
@@ -87,7 +87,7 @@
             Style="{StaticResource FeatureBorder}"
             PointerEntered="Border_PointerEntered" PointerExited="Border_PointerExited">
             <StackPanel    Style="{StaticResource FeatureStackPanel}">
-                <FontIcon Glyph="&#xE8EB;"   FontSize="40"/>
+                <FontIcon Glyph="&#xE899;"   FontSize="40"/>
                 <TextBlock
                     Text="EMOJI编码"    FontSize="14"/>
             </StackPanel>
@@ -98,7 +98,7 @@
             Style="{StaticResource FeatureBorder}"
             PointerEntered="Border_PointerEntered" PointerExited="Border_PointerExited">
             <StackPanel    Style="{StaticResource FeatureStackPanel}">
-                <FontIcon Glyph="&#xE8EB;"   FontSize="40"/>
+                <FontIcon Glyph="&#xE790;"   FontSize="40"/>
                 <TextBlock
                     Text="winui色卡"    FontSize="14"/>
             </StackPanel>

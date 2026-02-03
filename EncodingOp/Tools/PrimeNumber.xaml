@@ -32,7 +32,7 @@
         <TextBox    Header="结果"     
              Grid.Row="1" Grid.Column="3"   Grid.RowSpan="2"
                     x:Name="Output"
-             MinHeight="100" IsReadOnly="True"      MaxHeight="800"
+             MinHeight="100" IsReadOnly="True"      MaxHeight="500"
              AcceptsReturn="True"    TextWrapping="Wrap"/>  
 
         <Button x:Name="op" Grid.Row="3" Grid.Column="3"

@@ -73,30 +73,47 @@ namespace EncodingOp.Tools
             {
                 if (input[i] > '9' || input[i] < '0') return false;
             }
+            if (int.Parse(input) < 2) return false;
             return true;
         }
 
         private void Op(object sender, RoutedEventArgs e)
         {
-            if(isSingle)
+            Output.Text = "";
+            if (isSingle)
             {
                 string input = SingleInput.Text;
-                if (InputCheck(input)) return;
+                if (!InputCheck(input)) return;
                 int num = int.Parse(input);
+                if (checkPrime(num))
+                    Output.Text = num + " 是质数";
+                else
+                    Output.Text = num + " 不是质数";
             }
             else 
             {
                 string inputL = Left.Text;
-                if (InputCheck(inputL)) return;
+                if (!InputCheck(inputL)) return;
                 int left = int.Parse(inputL);
                 string inputR = Right.Text;
-                if (InputCheck(inputR)) return;
+                if (!InputCheck(inputR)) return;
                 int right = int.Parse(inputR);
+                if (left > right) return;
+
+                for(int i=left;i<=right;i++)
+                {
+                    if (checkPrime(i)) Output.Text += (i + " ");
+                }
             }
         }
 
-        private bool checkPrime(int a)
+        private bool checkPrime(int num)
         {
+            if (num == 2) return true;
+            for(int i=2;i<num;i++)
+            {
+                if (num % i == 0) return false;
+            }
             return true;
         }
     }
